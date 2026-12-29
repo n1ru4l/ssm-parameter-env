@@ -1,5 +1,10 @@
 # SSM Parameter Env
 
+[![CircleCI](https://img.shields.io/circleci/build/gh/n1ru4l/ssm-parameter-env)](https://circleci.com/gh/n1ru4l/ssm-parameter-env)
+[![npm version](https://img.shields.io/npm/v/@n1ru4l/ssm-parameter-env)](https://www.npmjs.com/package/@n1ru4l/ssm-parameter-env)
+[![npm downloads](https://img.shields.io/npm/dm/@n1ru4l/ssm-parameter-env)](https://www.npmjs.com/package/@n1ru4l/ssm-parameter-env)
+[![license](https://img.shields.io/github/license/n1ru4l/ssm-parameter-env)](LICENSE)
+
 Supply your environment with the [AWS Systems Manager Parameter Store](https://docs.aws.amazon.com/systems-manager/latest/userguide/systems-manager-paramstore.html)
 
 ## Install
